@@ -157,6 +157,7 @@ function NewAgentModal({ open, onOpenChange }: NewAgentModalProps) {
       return;
     }
 
+    // Submit the form data to create a new agent.
     createAgentMutation.mutate({
       name: trimmedName,
       description: description.trim() || null,
