@@ -145,6 +145,7 @@ function NewAgentModal({ open, onOpenChange }: NewAgentModalProps) {
     clearSubmitError();
   };
 
+  // Handle form submission.
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setValidationError("");
