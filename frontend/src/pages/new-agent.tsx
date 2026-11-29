@@ -134,6 +134,7 @@ function NewAgentModal({ open, onOpenChange }: NewAgentModalProps) {
     }
   };
 
+  // Handle changes to the selected provider.
   const handleProviderChange = (nextProvider: string) => {
     if (!isAgentProvider(nextProvider)) {
       return;
