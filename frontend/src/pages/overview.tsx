@@ -1,16 +1,10 @@
 import { useQuery } from "@tanstack/react-query";
-import {
-  ArrowUpRight,
-  Bot,
-  Cpu,
-  Layers3,
-  LoaderCircle,
-  Network,
-} from "lucide-react";
+import { ArrowUpRight, Bot, Cpu, Layers3, LoaderCircle, Network } from "lucide-react";
 import { Link } from "react-router";
 import { getApiErrorMessage, listAllAgents } from "../helpers/helpers";
 import { queryKeys } from "../lib/query-keys";
 
+// Overview page for the workspace, displaying agents and their configurations.
 function OverviewPage() {
   const agentsQuery = useQuery({
     queryKey: queryKeys.agents,
@@ -21,15 +15,11 @@ function OverviewPage() {
   const hasNoAgents = agentsQuery.isSuccess && agents.length === 0;
   const recentAgents = [...agents]
     .sort(
-      (left, right) =>
-        new Date(right.updated_at).getTime() -
-        new Date(left.updated_at).getTime(),
+      (left, right) => new Date(right.updated_at).getTime() - new Date(left.updated_at).getTime(),
     )
     .slice(0, 4);
   const providerCount = new Set(agents.map((agent) => agent.provider)).size;
-  const modelCount = new Set(
-    agents.map((agent) => `${agent.provider}:${agent.model}`),
-  ).size;
+  const modelCount = new Set(agents.map((agent) => `${agent.provider}:${agent.model}`)).size;
 
   const stats = [
     {
@@ -102,10 +92,7 @@ function OverviewPage() {
         </div>
       )}
 
-      <section
-        className="mb-6 grid gap-3 sm:grid-cols-3"
-        aria-label="Workspace statistics"
-      >
+      <section className="mb-6 grid gap-3 sm:grid-cols-3" aria-label="Workspace statistics">
         {stats.map(({ label, value, detail, icon: Icon }) => (
           <article
             key={label}
@@ -114,18 +101,13 @@ function OverviewPage() {
             <div className="flex items-center justify-between">
               <span className="text-xs text-[#7b8980]">{label}</span>
               {agentsQuery.isLoading ? (
-                <LoaderCircle
-                  size={16}
-                  className="animate-spin text-[#8b9b8e]"
-                />
+                <LoaderCircle size={16} className="animate-spin text-[#8b9b8e]" />
               ) : (
                 <Icon size={17} className="text-[#8b9b8e]" />
               )}
             </div>
             <div className="mt-5 flex items-end justify-between">
-              <span className="font-sans text-3xl font-semibold tracking-tight">
-                {value}
-              </span>
+              <span className="font-sans text-3xl font-semibold tracking-tight">{value}</span>
               <span className="pb-1 text-[10px] text-[#93a097]">{detail}</span>
             </div>
           </article>
@@ -172,9 +154,7 @@ function OverviewPage() {
         <article className="rounded-xl border border-[#e9ede9] bg-white p-5 sm:p-6">
           <div className="flex items-center justify-between">
             <div>
-              <h2 className="font-sans text-sm font-semibold">
-                Recently updated agents
-              </h2>
+              <h2 className="font-sans text-sm font-semibold">Recently updated agents</h2>
               <p className="mt-1 text-[11px] text-[#89958d]">
                 Sorted by most recent configuration update
               </p>
@@ -200,12 +180,8 @@ function OverviewPage() {
               <span className="mb-2 flex size-8 items-center justify-center rounded-full bg-[#f1f5ee] text-[#819873]">
                 <Bot size={16} />
               </span>
-              <p className="text-xs font-medium text-[#59675d]">
-                No agents yet
-              </p>
-              <p className="mt-1 text-[10px] text-[#98a39b]">
-                Created agents will appear here.
-              </p>
+              <p className="text-xs font-medium text-[#59675d]">No agents yet</p>
+              <p className="mt-1 text-[10px] text-[#98a39b]">Created agents will appear here.</p>
             </div>
           )}
 
