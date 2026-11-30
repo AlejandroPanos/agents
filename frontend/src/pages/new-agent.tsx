@@ -167,6 +167,7 @@ function NewAgentModal({ open, onOpenChange }: NewAgentModalProps) {
     });
   };
 
+  // Render the dialog content based on the current state.
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogContent className="max-h-[90vh] max-w-xl overflow-y-auto rounded-xl border border-[#e5ebe4] bg-white p-6 shadow-xl">
