@@ -6,6 +6,7 @@ import { queryKeys } from "../lib/query-keys";
 
 // Overview page for the workspace, displaying agents and their configurations.
 function OverviewPage() {
+  // Fetch all agents for the workspace.
   const agentsQuery = useQuery({
     queryKey: queryKeys.agents,
     queryFn: listAllAgents,
