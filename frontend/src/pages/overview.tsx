@@ -14,6 +14,8 @@ function OverviewPage() {
 
   // Extract agent data and compute derived state for the overview.
   const agents = agentsQuery.data ?? [];
+
+  // Determine if there are any agents and compute recent agents and counts.
   const hasAgents = agentsQuery.isSuccess && agents.length > 0;
   const hasNoAgents = agentsQuery.isSuccess && agents.length === 0;
   const recentAgents = [...agents]
