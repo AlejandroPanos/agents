@@ -17,6 +17,8 @@ function OverviewPage() {
 
   // Determine if there are any agents and compute recent agents and counts.
   const hasAgents = agentsQuery.isSuccess && agents.length > 0;
+
+  // Determine if there are no agents.
   const hasNoAgents = agentsQuery.isSuccess && agents.length === 0;
   const recentAgents = [...agents]
     .sort(
