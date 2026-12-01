@@ -11,6 +11,8 @@ function OverviewPage() {
     queryKey: queryKeys.agents,
     queryFn: listAllAgents,
   });
+
+  // Extract agent data and compute derived state for the overview.
   const agents = agentsQuery.data ?? [];
   const hasAgents = agentsQuery.isSuccess && agents.length > 0;
   const hasNoAgents = agentsQuery.isSuccess && agents.length === 0;
