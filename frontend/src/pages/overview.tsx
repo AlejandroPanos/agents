@@ -27,6 +27,8 @@ function OverviewPage() {
       (left, right) => new Date(right.updated_at).getTime() - new Date(left.updated_at).getTime(),
     )
     .slice(0, 4);
+
+  // Compute the number of unique providers and models.
   const providerCount = new Set(agents.map((agent) => agent.provider)).size;
   const modelCount = new Set(agents.map((agent) => `${agent.provider}:${agent.model}`)).size;
 
