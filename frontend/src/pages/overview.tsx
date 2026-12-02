@@ -20,6 +20,8 @@ function OverviewPage() {
 
   // Determine if there are no agents.
   const hasNoAgents = agentsQuery.isSuccess && agents.length === 0;
+
+  // Compute recent agents and counts for providers and models.
   const recentAgents = [...agents]
     .sort(
       (left, right) => new Date(right.updated_at).getTime() - new Date(left.updated_at).getTime(),
