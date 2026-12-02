@@ -30,6 +30,8 @@ function OverviewPage() {
 
   // Compute the number of unique providers and models.
   const providerCount = new Set(agents.map((agent) => agent.provider)).size;
+
+  // Compute the number of unique models.
   const modelCount = new Set(agents.map((agent) => `${agent.provider}:${agent.model}`)).size;
 
   const stats = [
