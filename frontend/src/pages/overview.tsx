@@ -34,6 +34,7 @@ function OverviewPage() {
   // Compute the number of unique models.
   const modelCount = new Set(agents.map((agent) => `${agent.provider}:${agent.model}`)).size;
 
+  // Prepare statistics for display in the overview section.
   const stats = [
     {
       label: "Agents configured",
