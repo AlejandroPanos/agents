@@ -56,6 +56,7 @@ function OverviewPage() {
     },
   ];
 
+  // Render the overview page with workspace statistics and recent agents.
   return (
     <div className="mx-auto max-w-6xl">
       <header className="mb-10 flex items-center justify-between gap-4">
