@@ -44,6 +44,7 @@ import {
   SelectValue,
 } from "../components/ui/select";
 
+// Format the label for a conversation, using its title if available, otherwise using the creation date.
 function formatConversationLabel(conversation: ConversationResponse): string {
   if (conversation.title?.trim()) {
     return conversation.title;
