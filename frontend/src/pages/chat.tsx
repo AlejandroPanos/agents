@@ -56,6 +56,8 @@ function formatConversationLabel(conversation: ConversationResponse): string {
 function ChatPage() {
   // Initialize query client and state variables for the chat page.
   const queryClient = useQueryClient();
+
+  // State for selected agent, conversation, and draft message.
   const [selectedAgentId, setSelectedAgentId] = useState("");
   const [selectedConversationId, setSelectedConversationId] = useState("");
   const [draft, setDraft] = useState("");
