@@ -52,6 +52,7 @@ function formatConversationLabel(conversation: ConversationResponse): string {
   return `Chat · ${new Date(conversation.created_at).toLocaleString()}`;
 }
 
+// Chat page for interacting with agents and managing conversations.
 function ChatPage() {
   const queryClient = useQueryClient();
   const [selectedAgentId, setSelectedAgentId] = useState("");
