@@ -62,6 +62,8 @@ function ChatPage() {
 
   // State for selected conversation and draft message.
   const [selectedConversationId, setSelectedConversationId] = useState("");
+
+  // State for conversation to rename and delete, and for rename input and error.
   const [draft, setDraft] = useState("");
   const [conversationToRename, setConversationToRename] = useState<ConversationResponse | null>(
     null,
