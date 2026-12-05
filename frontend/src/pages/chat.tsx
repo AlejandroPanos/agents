@@ -59,6 +59,8 @@ function ChatPage() {
 
   // State for selected agent, conversation, and draft message.
   const [selectedAgentId, setSelectedAgentId] = useState("");
+
+  // State for selected conversation and draft message.
   const [selectedConversationId, setSelectedConversationId] = useState("");
   const [draft, setDraft] = useState("");
   const [conversationToRename, setConversationToRename] = useState<ConversationResponse | null>(
