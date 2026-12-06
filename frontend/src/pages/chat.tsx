@@ -78,6 +78,8 @@ function ChatPage() {
 
   // State for rename title and error.
   const [renameTitle, setRenameTitle] = useState("");
+
+  // State for rename error.
   const [renameError, setRenameError] = useState("");
 
   const agentsQuery = useQuery({
