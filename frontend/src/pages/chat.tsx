@@ -75,6 +75,8 @@ function ChatPage() {
   const [conversationToDelete, setConversationToDelete] = useState<ConversationResponse | null>(
     null,
   );
+
+  // State for rename title and error.
   const [renameTitle, setRenameTitle] = useState("");
   const [renameError, setRenameError] = useState("");
 
