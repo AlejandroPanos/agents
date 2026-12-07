@@ -82,6 +82,7 @@ function ChatPage() {
   // State for rename error.
   const [renameError, setRenameError] = useState("");
 
+  // Fetch all agents for the workspace.
   const agentsQuery = useQuery({
     queryKey: queryKeys.agents,
     queryFn: listAllAgents,
