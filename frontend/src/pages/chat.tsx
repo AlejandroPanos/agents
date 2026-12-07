@@ -90,6 +90,8 @@ function ChatPage() {
 
   // Extract agent data and determine the active agent.
   const agents = agentsQuery.data ?? [];
+
+  // Determine the active agent ID and the corresponding agent object.
   const activeAgentId = agents.some((agent) => agent.id === selectedAgentId)
     ? selectedAgentId
     : (agents[0]?.id ?? "");
