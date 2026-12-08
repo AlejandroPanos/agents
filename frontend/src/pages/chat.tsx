@@ -105,6 +105,8 @@ function ChatPage() {
     queryFn: () => listConversations(activeAgentId, { limit: 100 }),
     enabled: Boolean(activeAgentId),
   });
+
+  // Extract conversation data and determine the active conversation.
   const conversations = conversationsQuery.data ?? [];
   const activeConversation =
     conversations.find((conversation) => conversation.id === selectedConversationId) ??
