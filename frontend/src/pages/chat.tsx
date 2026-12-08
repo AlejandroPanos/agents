@@ -99,6 +99,7 @@ function ChatPage() {
   // Find the active agent object based on the active agent ID.
   const activeAgent = agents.find((agent) => agent.id === activeAgentId);
 
+  // Fetch conversations for the active agent and determine the active conversation.
   const conversationsQuery = useQuery({
     queryKey: queryKeys.conversations(activeAgentId),
     queryFn: () => listConversations(activeAgentId, { limit: 100 }),
