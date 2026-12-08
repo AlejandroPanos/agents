@@ -95,6 +95,8 @@ function ChatPage() {
   const activeAgentId = agents.some((agent) => agent.id === selectedAgentId)
     ? selectedAgentId
     : (agents[0]?.id ?? "");
+
+  // Find the active agent object based on the active agent ID.
   const activeAgent = agents.find((agent) => agent.id === activeAgentId);
 
   const conversationsQuery = useQuery({
