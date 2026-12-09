@@ -128,6 +128,7 @@ function ChatPage() {
   // Extract messages from the active conversation.
   const messages = conversationQuery.data?.messages ?? [];
 
+  // Mutation for creating a new conversation.
   const createConversationMutation = useMutation({
     mutationFn: (agentId: string) => createConversation(agentId),
     onSuccess: (conversation) => {
