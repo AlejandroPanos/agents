@@ -115,6 +115,7 @@ function ChatPage() {
     conversations[0] ??
     null;
 
+  // Fetch the active conversation details and its messages.
   const conversationQuery = useQuery({
     queryKey: queryKeys.conversation(activeConversation?.id ?? ""),
     queryFn: () =>
