@@ -108,6 +108,8 @@ function ChatPage() {
 
   // Extract conversation data and determine the active conversation.
   const conversations = conversationsQuery.data ?? [];
+
+  // Determine the active conversation based on the selected conversation ID or default to the first conversation.
   const activeConversation =
     conversations.find((conversation) => conversation.id === selectedConversationId) ??
     conversations[0] ??
