@@ -124,6 +124,8 @@ function ChatPage() {
         : Promise.reject(new Error("Conversation ID is required.")),
     enabled: Boolean(activeConversation?.id),
   });
+
+  // Extract messages from the active conversation.
   const messages = conversationQuery.data?.messages ?? [];
 
   const createConversationMutation = useMutation({
