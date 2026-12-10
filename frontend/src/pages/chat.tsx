@@ -185,6 +185,8 @@ function ChatPage() {
       setConversationToRename(null);
     },
   });
+
+  // Mutation for deleting an existing conversation.
   const deleteConversationMutation = useMutation({
     mutationFn: ({ conversationId }: { conversationId: string; agentId: string }) =>
       deleteConversation(conversationId),
