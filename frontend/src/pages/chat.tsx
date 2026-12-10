@@ -165,6 +165,8 @@ function ChatPage() {
       setDraft("");
     },
   });
+
+  // Mutation for renaming an existing conversation.
   const renameConversationMutation = useMutation({
     mutationFn: ({ conversationId, title }: { conversationId: string; title: string }) =>
       updateConversation(conversationId, { title }),
