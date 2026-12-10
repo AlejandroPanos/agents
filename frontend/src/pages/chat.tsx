@@ -142,6 +142,8 @@ function ChatPage() {
       });
     },
   });
+
+  // Mutation for sending a message in the active conversation.
   const sendMessageMutation = useMutation({
     mutationFn: ({ conversationId, content }: { conversationId: string; content: string }) =>
       sendMessage(conversationId, { content }),
