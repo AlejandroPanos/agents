@@ -217,6 +217,7 @@ function ChatPage() {
     sendMessageMutation.reset();
   };
 
+  // Handler for changing the active conversation.
   const handleConversationChange = (conversationId: string) => {
     setSelectedConversationId(conversationId);
     setDraft("");
