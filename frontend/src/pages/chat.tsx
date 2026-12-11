@@ -208,6 +208,7 @@ function ChatPage() {
     },
   });
 
+  // Handler for changing the active agent.
   const handleAgentChange = (agentId: string) => {
     setSelectedAgentId(agentId);
     setSelectedConversationId("");
