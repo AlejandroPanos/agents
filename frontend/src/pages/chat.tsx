@@ -224,6 +224,7 @@ function ChatPage() {
     sendMessageMutation.reset();
   };
 
+  // Handler for creating a new conversation.
   const handleCreateConversation = () => {
     if (!activeAgentId || createConversationMutation.isPending) {
       return;
