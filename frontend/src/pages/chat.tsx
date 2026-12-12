@@ -246,6 +246,7 @@ function ChatPage() {
     });
   };
 
+  // Handler for renaming an existing conversation.
   const handleRename = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (!conversationToRename) return;
