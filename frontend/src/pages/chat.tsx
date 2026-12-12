@@ -233,6 +233,7 @@ function ChatPage() {
     createConversationMutation.mutate(activeAgentId);
   };
 
+  // Handler for sending a message in the active conversation.
   const handleSend = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const content = draft.trim();
