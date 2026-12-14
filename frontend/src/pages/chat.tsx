@@ -271,6 +271,7 @@ function ChatPage() {
     });
   };
 
+  // Determine the mutation error message to display.
   const mutationError = createConversationMutation.isError
     ? getApiErrorMessage(
         createConversationMutation.error,
