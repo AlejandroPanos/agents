@@ -262,6 +262,7 @@ function ChatPage() {
     });
   };
 
+  // Handler for deleting an existing conversation.
   const handleDelete = () => {
     if (!conversationToDelete) return;
     deleteConversationMutation.mutate({
