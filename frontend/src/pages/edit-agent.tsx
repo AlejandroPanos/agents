@@ -75,6 +75,8 @@ function EditAgentModal({ agent }: EditAgentModalProps) {
       option === agent.provider ||
       modelsQuery.data?.models.some((modelOption) => modelOption.provider === option),
   );
+
+  // Determine if the form submission is pending and the error message to display.
   const isPending = updateMutation.isPending;
   const errorMessage =
     validationMessage ||
