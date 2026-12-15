@@ -63,6 +63,7 @@ function EditAgentModal({ agent }: EditAgentModalProps) {
     },
   });
 
+  // Filter available models based on the selected provider and ensure the provider is valid.
   const availableModels =
     modelsQuery.data?.models.filter(
       (option) => option.provider === provider && isAgentProvider(option.provider),
