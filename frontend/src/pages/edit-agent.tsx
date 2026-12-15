@@ -68,6 +68,8 @@ function EditAgentModal({ agent }: EditAgentModalProps) {
     modelsQuery.data?.models.filter(
       (option) => option.provider === provider && isAgentProvider(option.provider),
     ) ?? [];
+
+  // Filter provider options to include only those that have available models or match the agent's current provider.
   const providerOptions = providers.filter(
     (option) =>
       option === agent.provider ||
