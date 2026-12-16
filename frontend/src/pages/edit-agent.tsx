@@ -86,6 +86,7 @@ function EditAgentModal({ agent }: EditAgentModalProps) {
       ? getApiErrorMessage(updateMutation.error, "Could not update the agent. Please try again.")
       : "");
 
+  // Reset the form to its initial state.
   const resetForm = () => {
     setName(agent.name);
     setDescription(agent.description ?? "");
