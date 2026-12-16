@@ -78,6 +78,8 @@ function EditAgentModal({ agent }: EditAgentModalProps) {
 
   // Determine if the form submission is pending and the error message to display.
   const isPending = updateMutation.isPending;
+
+  // Determine the error message to display based on validation and mutation errors.
   const errorMessage =
     validationMessage ||
     (updateMutation.isError
